@@ -50,7 +50,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="effective-date">Effective date: <strong>July 4, 2026</strong></p>
+<p class="effective-date">Effective date: <strong>December 28, 2026</strong></p>
 
 <p>
   Cultivate ("the App," "we," "us") is built around a simple idea: help you be
@@ -60,54 +60,71 @@
 
 <div class="card">
   <strong>The short version:</strong> everything you enter into Cultivate — the
-  people you track, your notes, goals, and photos — stays on your device. We do
-  not operate a server that stores your personal content, and we do not sell or
-  share your data. The only information that leaves your device is a small set
-  of anonymous, aggregate usage signals described below, which are never linked
-  to your identity.
+  people you track, your notes, goals, and photos — stays on your own devices
+  and, if you use iCloud, in your private iCloud account. We do not operate a
+  server that stores your personal content, we cannot see it, and we do not sell
+  or share your data. The only information that reaches us is a small set of
+  anonymous, aggregate usage signals described below, which are never linked to
+  your identity.
 </div>
 
 <h2>1. Information You Provide</h2>
 <p>
   When you use Cultivate, you may enter information such as relationship names,
   photos, notes, goals, special dates, and activity logs. This information is
-  stored entirely on your device using Apple's on-device SwiftData storage
-  framework. We do not have a backend server, and this information is never
-  transmitted to us or to any third party.
+  stored on your device using Apple's SwiftData storage framework. We do not
+  have a backend server, and this information is never transmitted to us or to
+  any third party.
 </p>
 <p>
-  Because this data lives on your device, it is included in your device's
-  standard iCloud backup if you have that enabled — the same way your other
-  apps' data is backed up. We do not have access to your iCloud backups.
+  <strong>iCloud sync.</strong> If your device is signed in to iCloud, Cultivate
+  keeps your information in step across your iPhone, iPad, and Mac using Apple's
+  CloudKit service. It is stored in the private database of <em>your</em> iCloud
+  account, which only you can access — we, as the developer, cannot see,
+  read, or retrieve it. Apple's privacy policy governs how iCloud stores that
+  data. If you are not signed in to iCloud, everything stays on that device only.
+</p>
+<p>
+  Your data is also included in your device's standard iCloud backup if you
+  have that enabled, the same way your other apps' data is backed up. We do not
+  have access to your iCloud backups.
+</p>
+<p>
+  <strong>Free trial.</strong> So that the free trial belongs to your Apple ID
+  rather than to one device, the App saves the date your trial began in your
+  device's Keychain and in iCloud key-value storage. That date is the only thing
+  stored there; it contains no personal content.
 </p>
 
 <h2>2. Automatically Collected Information (Analytics)</h2>
 <p>
   Cultivate uses a privacy-focused analytics service called
-  <a href="https://telemetrydeck.com" target="_blank" rel="noopener">TelemetryDeck</a>
+  <a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>
   to understand which parts of the App people find useful, so we know where to
   invest our development time. This is limited to anonymous, aggregate signals
   such as:
 </p>
 <ul>
-  <li>The type of relationship created (e.g., "Friend," "Wife," "Mentor") and its priority tier</li>
+  <li>The type of relationship created (e.g., "Friend," "Wife," "Mentor")</li>
   <li>The category or trait of a plan applied (e.g., "Marriage," "Courage — Ages 9–11") — never the plan's private title or your notes</li>
   <li>The category of a brainstorm goal saved</li>
-  <li>Whether a goal was completed, and its recurrence type</li>
+  <li>Whether a goal was completed or skipped, and its recurrence type</li>
+  <li>How far someone got through first-time setup, and roughly how often the App is opened</li>
+  <li>Whether the paywall was shown, a purchase or restore was attempted, or a trial ended</li>
+  <li>Whether reminders were allowed, and which kind of reminder was opened</li>
 </ul>
-<p>These signals never include:</p>
+<p>Counts are rounded into broad ranges. These signals never include:</p>
 <ul>
-  <li>Names, photos, or any personal content you've entered</li>
-  <li>Your device's advertising identifier (IDFA) or any persistent identifier tied to you</li>
+  <li>Names, photos, notes, goal titles, or any personal content you've entered</li>
+  <li>Your device's advertising identifier (IDFA)</li>
   <li>Your location, contacts, or any data outside the App itself</li>
 </ul>
 <p>
-  Each signal is independent — we do not set any user identifier that would let
-  us connect two signals together as "the same person," and TelemetryDeck
-  hashes technical identifiers on your device before anything is sent, so
-  nothing is linked back to your identity. Because of this, Cultivate does not
-  need to show Apple's App Tracking Transparency prompt — this analytics
-  approach does not meet Apple's definition of "tracking."
+  TelemetryDeck hashes technical identifiers on your device before anything is
+  sent, so nothing is linked back to your identity. Because of this, Cultivate
+  does not need to show Apple's App Tracking Transparency prompt — this
+  analytics approach does not meet Apple's definition of "tracking." Analytics
+  are sent only from App Store copies of the App, never from test builds.
 </p>
 
 <h2>3. Purchases</h2>
@@ -129,14 +146,20 @@
 <h2>5. Photos</h2>
 <p>
   If you choose to add a photo to a relationship, it is selected using Apple's
-  standard photo picker, stored locally in the App's on-device database, and
-  never uploaded anywhere. We never request or receive access to your full
-  photo library.
+  standard photo picker and stored in the App's database with the rest of that
+  relationship — on your device and, if you use iCloud, in your private iCloud
+  account so your other devices can show it. It is never uploaded to us. We
+  never request or receive access to your full photo library.
 </p>
 
 <h2>6. Third-Party Services</h2>
 <table>
   <tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr>
+  <tr>
+    <td>Apple (iCloud / CloudKit)</td>
+    <td>Syncing your data between your own devices</td>
+    <td>Your Cultivate content, stored in your private iCloud account; not accessible to us</td>
+  </tr>
   <tr>
     <td>Apple (StoreKit)</td>
     <td>Processing in-app purchases</td>
@@ -157,24 +180,30 @@
   account, and does not knowingly collect personal information from children.
   Any information about a child (for example, tracking a parent's relationship
   with their son or daughter) is entered voluntarily by the adult user and
-  stored only on that adult's own device.
+  stored only on that adult's own devices and private iCloud account.
 </p>
 
 <h2>8. Your Rights and Choices</h2>
 <ul>
   <li>
-    <strong>Your content:</strong> since all relationship data stays on your
-    device, you have complete control over it. Deleting the App deletes this
-    data. You can also delete individual relationships or entries at any time
-    within the App.
+    <strong>Your content:</strong> your relationship data belongs to you and
+    stays in your control. You can delete individual relationships or entries
+    at any time within the App, and those deletions sync to your other devices.
+    Deleting the App removes the copy on that device only; your iCloud copy
+    remains so your other devices keep working. To remove the iCloud copy as
+    well, delete your people within the App first, or delete Cultivate's data
+    from your iCloud storage in your device's Settings.
+  </li>
+  <li>
+    <strong>iCloud:</strong> signing out of iCloud, or turning off iCloud for
+    Cultivate in Settings, stops syncing. Your data stays on that device.
   </li>
   <li>
     <strong>Analytics:</strong> because the usage signals described in Section
-    2 are anonymous and not linked to your identity from the moment they're
-    created, we have no way to identify which signals came from you
-    specifically, and therefore cannot access, export, or delete an
-    individual's analytics history on request — there is nothing identifying
-    to look up.
+    2 are anonymous and not linked to your identity, we have no way to identify
+    which signals came from you specifically, and therefore cannot access,
+    export, or delete an individual's analytics history on request — there is
+    nothing identifying to look up.
   </li>
   <li>
     <strong>EU/UK users:</strong> if you are located in the European Economic
@@ -188,11 +217,11 @@
 
 <h2>9. Data Retention</h2>
 <p>
-  Your relationship content is retained on your device for as long as you keep
-  the App installed, or until you delete it within the App. Anonymous usage
-  signals are retained by TelemetryDeck according to their standard retention
-  practices; since they are not linked to your identity, they cannot be
-  individually deleted on request.
+  Your relationship content is kept on your devices, and in your private iCloud
+  account if you use iCloud, until you delete it. Anonymous usage signals are
+  retained by TelemetryDeck according to their standard retention practices;
+  since they are not linked to your identity, they cannot be individually
+  deleted on request.
 </p>
 
 <h2>10. Changes to This Policy</h2>
@@ -207,7 +236,7 @@
 <p>
   If you have questions about this privacy policy or how Cultivate handles
   information, refer to the support page at
-  <a href="https://cultivate-support.carrd.co/" target="_blank" rel="noopener">https://cultivate-support.carrd.co/</a>.
+  <a href="https://cultivate-support.carrd.co/">https://cultivate-support.carrd.co/</a>.
 </p>
 
 <footer>
